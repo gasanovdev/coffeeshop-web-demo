@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Макет лендинга Demo Coffee</title>
+<meta name="claude:search" content="Макет лендинга кофейни Demo Coffee на русском языке в стиле оранжевой рамки, кремовых блоков и крупных заголовков. Меню с ценами, локации, бронь столика с полем телефона и футер. Статичная страница для просмотра дизайна.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/react-phone-number-input@3.4.12/style.css">
+<script type="importmap">
+{"imports":{
+  "react":"https://cdn.jsdelivr.net/npm/react@18.3.1/+esm",
+  "react-dom/client":"https://cdn.jsdelivr.net/npm/react-dom@18.3.1/client/+esm"
+}}
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="frame">
+
+
+  <header class="wrap nav">
+    <nav aria-label="Основная">
+      <ul>
+        <li><a href="#menu">Меню</a></li>
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#places">Адреса</a></li>
+      </ul>
+    </nav>
+    <a class="logo" href="#"><i></i>Demo Coffee</a>
+    <div class="right"><a class="btn btn-orange" href="#menu">Заказать →</a></div>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="lines" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <h1 id="hero-title">Свежий кофе<br>каждое утро</h1>
+        <a class="btn btn-line" href="#book">Забронировать столик</a>
+      </div>
+      <div class="hero-img">
+        <img class="cup" src="img/hero-iced-latte.png" alt="Холодный латте в стакане со льдом">
+      </div>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true">
+    <div class="track">
+      <p>Крепко <span>●</span> Мягко <span>●</span> Свежо <span>●</span> Честно <span>●</span> Тепло <span>●</span> Крепко <span>●</span> Мягко <span>●</span> Свежо <span>●</span> Честно <span>●</span> Тепло <span>●</span></p>
+      <p>Крепко <span>●</span> Мягко <span>●</span> Свежо <span>●</span> Честно <span>●</span> Тепло <span>●</span> Крепко <span>●</span> Мягко <span>●</span> Свежо <span>●</span> Честно <span>●</span> Тепло <span>●</span></p>
+    </div>
+  </div>
+
+  <section class="section" id="menu" aria-labelledby="menu-title">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">Меню и цены</div>
+        <h2 class="h2" id="menu-title" style="margin-top:12px">Любимые напитки</h2>
+        <p class="sub">Выберите напиток и добавьте в заказ. Цены указаны для примера.</p>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Категории меню">
+        <button class="tab" role="tab" aria-selected="true">Популярное</button>
+        <button class="tab" role="tab" aria-selected="false">Холодные</button>
+        <button class="tab" role="tab" aria-selected="false">Горячие</button>
+        <button class="tab" role="tab" aria-selected="false">Десерты</button>
+      </div>
+
+      <div class="grid">
+        <article class="item">
+          <div class="pic"><img class="blend" src="img/hero-iced-latte.png" alt="Айс-латте"></div>
+          <div class="info">
+            <div><h3>Айс-латте</h3><div class="price">290 ₽</div></div>
+            <button class="add">Заказать</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="pic"><img src="img/latte-art.png" alt="Капучино"></div>
+          <div class="info">
+            <div><h3>Капучино</h3><div class="price">240 ₽</div></div>
+            <button class="add">Заказать</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="pic"><img class="blend" src="img/cold-brew.png" alt="Колд брю"></div>
+          <div class="info">
+            <div><h3>Колд брю</h3><div class="price">320 ₽</div></div>
+            <button class="add">Заказать</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="pic"><img src="img/latte-art.png" alt="Флэт уайт"></div>
+          <div class="info">
+            <div><h3>Флэт уайт</h3><div class="price">260 ₽</div></div>
+            <button class="add">Заказать</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="pic"><img src="img/cake.png" alt="Морковный торт с кофе"></div>
+          <div class="info">
+            <div><h3>Морковный торт</h3><div class="price">210 ₽</div></div>
+            <button class="add">Заказать</button>
+          </div>
+        </article>
+        <article class="item">
+          <div class="pic"><img src="img/beans.png" alt="Зёрна в упаковке"></div>
+          <div class="info">
+            <div><h3>Зёрна с собой</h3><div class="price">780 ₽</div></div>
+            <button class="add">Заказать</button>
+          </div>
+        </article>
+      </div>
+      <p class="note">Все цены указаны с НДС. Полный список — у бариста.</p>
+    </div>
+  </section>
+
+  <section class="dark-block" aria-labelledby="dark-title">
+    <span class="sticker" style="left:9%;top:20%;transform:rotate(-5deg)">Свежая обжарка</span>
+    <span class="sticker g" style="left:8%;bottom:20%;transform:rotate(3deg)">Натуральные зёрна</span>
+    <span class="sticker o" style="right:9%;top:28%;transform:rotate(6deg)">Сливочная текстура</span>
+    <span class="sticker" style="right:8%;bottom:18%;transform:rotate(-3deg)">Без лишнего сахара</span>
+    <h2 id="dark-title">Заряжайтесь с утра<br>и <mark>оставайтесь</mark><br>в хорошем настроении</h2>
+    <p>Мы варим кофе, который бодрит и не давит. Один глоток — и день складывается лучше.</p>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="split">
+        <img src="img/barista.png" alt="Бариста наливает молоко в капучино">
+        <div>
+          <div class="eyebrow">О нас</div>
+          <h2 class="h2" id="about-title">Ремесло,<br>которое видно<br>в каждой чашке</h2>
+          <p>Demo Coffee начиналась как маленькая кофейня с одной кофемашиной. Мы и сейчас работаем так же: меньше позиций, больше внимания к каждой.</p>
+          <p>Замените этот текст на настоящую историю кофейни.</p>
+          <a class="btn btn-line" href="#places" style="margin-top:8px">Наши адреса</a>
+        </div>
+      </div>
+
+      <div class="values">
+        <div class="value"><div class="num">01</div><h3>Качество без компромиссов</h3><p>Зёрна отбираем по вкусу. Каждую партию пробуем перед запуском.</p></div>
+        <div class="value"><div class="num">02</div><h3>Внимание к деталям</h3><p>Молоко, температура и помол настраиваются под каждый напиток.</p></div>
+        <div class="value"><div class="num">03</div><h3>Тепло для гостей</h3><p>Уютные места, быстрый сервис и понятное меню без лишних вопросов.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="places" aria-labelledby="places-title">
+    <div class="wrap">
+      <div class="center">
+        <div class="eyebrow">Адреса</div>
+        <h2 class="h2" id="places-title" style="margin-top:12px">Приходите к нам</h2>
+      </div>
+      <div class="locs">
+        <article class="loc">
+          <img src="img/facade.png" alt="Фасад кофейни Demo Coffee на вечерней улице">
+          <div class="txt">
+            <h3>Demo Coffee, Центр</h3>
+            <div class="meta"><b>ул. Примерная, 1</b><span>Пн–Пт 08:00–21:00 · Сб–Вс 09:00–22:00</span></div>
+            <a class="btn btn-orange" href="#">Проложить маршрут</a>
+          </div>
+        </article>
+        <article class="loc">
+          <img src="img/interior.png" alt="Интерьер кофейни с кирпичными стенами и растениями">
+          <div class="txt">
+            <h3>Demo Coffee, Север</h3>
+            <div class="meta"><b>пр. Образцовый, 25</b><span>Ежедневно 08:00–22:00</span></div>
+            <a class="btn btn-orange" href="#">Проложить маршрут</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="book" style="padding-top:0" aria-labelledby="book-title">
+    <div class="wrap">
+      <div class="reserve">
+        <div class="eyebrow center">Бронь</div>
+        <h3 id="book-title" style="margin-top:10px">Забронируйте столик</h3>
+        <form class="form" onsubmit="event.preventDefault()">
+          <div class="field"><label for="f-name">Имя</label><input id="f-name" name="name" placeholder="Как к вам обращаться"></div>
+          <div class="field"><label>Телефон</label><div id="phone-root"><input id="f-phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" style="width:100%;height:50px;border-radius:14px;border:1.5px solid var(--line);background:var(--cream);padding:0 16px;font-family:var(--body);font-size:15px"></div></div>
+          <div class="field"><label for="f-loc">Кофейня</label><select id="f-loc" name="loc"><option>Demo Coffee, Центр</option><option>Demo Coffee, Север</option></select></div>
+          <div class="field"><label for="f-guests">Гостей</label><select id="f-guests" name="guests"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select></div>
+          <div class="field"><label for="f-date">Дата</label><input id="f-date" name="date" type="date"></div>
+          <div class="field"><label for="f-time">Время</label><input id="f-time" name="time" type="time"></div>
+          <div class="field full"><label for="f-msg">Комментарий</label><textarea id="f-msg" name="msg" placeholder="Например: место у окна"></textarea></div>
+          <button class="btn btn-orange" type="submit">Забронировать →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot">
+        <div>
+          <div class="logo" style="color:var(--cream)"><i></i>Demo Coffee</div>
+          <p style="margin-top:14px;font-size:14px;color:#C9A68C;max-width:30ch">Небольшая кофейня с честным кофе и тёплой атмосферой.</p>
+        </div>
+        <div><h4>Меню</h4><ul><li><a href="#menu">Холодные напитки</a></li><li><a href="#menu">Горячие напитки</a></li><li><a href="#menu">Десерты</a></li></ul></div>
+        <div><h4>Компания</h4><ul><li><a href="#about">О нас</a></li><li><a href="#places">Адреса</a></li><li><a href="#book">Бронь</a></li></ul></div>
+        <div><h4>Контакты</h4><ul><li><a href="tel:+70000000000">+7 (000) 000-00-00</a></li><li><a href="mailto:hello@example.com">hello@example.com</a></li><li>Instagram · Telegram</li></ul></div>
+      </div>
+      <div class="copy"><span>© 2026 Demo Coffee. Все права защищены.</span><span>Политика конфиденциальности</span></div>
+    </div>
+  </footer>
+
+</div>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
